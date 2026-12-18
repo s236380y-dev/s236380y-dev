@@ -1,10 +1,10 @@
-# こんにちは、Yuki Sawadaです 👋
+# こんにちは👋
 
 [English](README.en.md)
 
-**東京農工大学（TUAT）**
+**澤田 悠生 Yuki Sawada**
 
-AI for Science | 材料科学 | 光触媒
+東京農工大学 農学部 環境資源科学科 中田研究室 学部4年
 
 ## 自己紹介
 
