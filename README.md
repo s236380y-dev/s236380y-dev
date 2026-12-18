@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-**澤田 悠生 Yuki Sawada**
+## 澤田 悠生 Yuki Sawada
 
 東京農工大学 農学部 環境資源科学科 中田研究室 学部4年
 
