@@ -14,4 +14,5 @@
 `Python` `GraphRAG` `OpenAI API` `Git` `GitHub` `VS Code` `Jupyter` 
 
 https://sites.google.com/go.tuat.ac.jp/nakatalab/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=1
+
 E-mail: s236380y@st.go.tuat.ac.jp
